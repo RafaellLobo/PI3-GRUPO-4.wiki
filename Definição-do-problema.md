@@ -68,29 +68,40 @@ das 10 features mais relevantes, em comparação ao baseline baseado em volume,
 diâmetro, esfericidade e Regressão Logística?
 ● S — Específica: LIDC-IDRI + features radiômicas + scoring de risco de
 malignidade.
+
 ● M — Mensurável: AUC-ROC + correlação de Spearman + Top-10 features.
+
 ● A — Alcançável: PyRadiomics + modelos tradicionais de Machine Learning
 previstos no projeto.
+
 ● R — Relevante: avaliação do risco de malignidade de nódulos pulmonares.
+
 ● T — Temporal: até o final do semestre.
 
 ## 5. MÉTRICAS DE SUCESSO:
 
 ● AUC-ROC: medir a capacidade do modelo de diferenciar nódulos benignos e
 malignos.
+
 ○ Baseline: AUC ≥ 0,70
+
 ○ Modelo com features radiômicas completas: AUC ≥ 0,80
+
 ● Correlação de Spearman: medir a relação entre o score previsto pelo modelo
 e a malignidade mediana atribuída pelos radiologistas.
+
 ● Feature Importance: identificar e apresentar as 10 features radiômicas mais
 relevantes para a predição, utilizando técnicas como SHAP ou importância
 por impureza.
+
 ● Comparação com Lung-RADS: verificar qualitativamente se o score
 produzido pelo modelo apresenta concordância com a estratificação clínica
 Lung-RADS.
+
 ● Sensibilidade e especificidade: avaliar principalmente a capacidade do
 modelo de identificar corretamente os casos malignos, considerando que
 falsos negativos possuem maior impacto clínico.
+
 ● Intervalo de confiança de 95%: todas as métricas numéricas devem ser
 acompanhadas de IC 95%, calculado por bootstrap com no mínimo 500
 reamostragens.
